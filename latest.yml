@@ -1,8 +1,8 @@
-version: 1.4.3
+version: 1.5.0
 files:
-  - url: RVM-Setup-1.4.3.exe
-    sha512: 55WJt+tT07d3wi14GNhez9T/NxFFwFIvQvTxXWgdZ8kE7SFs/vG0wgIuPVJJr+kpA201MqUn8PbYvcKU50Rjsw==
-    size: 97026025
-path: RVM-Setup-1.4.3.exe
-sha512: 55WJt+tT07d3wi14GNhez9T/NxFFwFIvQvTxXWgdZ8kE7SFs/vG0wgIuPVJJr+kpA201MqUn8PbYvcKU50Rjsw==
-releaseDate: '2026-12-09T03:02:29.332Z'
+  - url: https://github.com/rongvietmedia/rvm-release/releases/download/win-1.5.0/RVM-Setup-1.5.0.exe
+    sha512: 7wRn3ZjhWb2zOAXXjKKvTcmFgwOFpbp3ZDLF7vK7BHbvJIwiQV1L9VBrsSXpVCvDgNnIQedr79XQFpqdKraA0A==
+    size: 138323153
+path: https://github.com/rongvietmedia/rvm-release/releases/download/win-1.5.0/RVM-Setup-1.5.0.exe
+sha512: 7wRn3ZjhWb2zOAXXjKKvTcmFgwOFpbp3ZDLF7vK7BHbvJIwiQV1L9VBrsSXpVCvDgNnIQedr79XQFpqdKraA0A==
+releaseDate: '2026-12-22T17:27:21.720Z'
