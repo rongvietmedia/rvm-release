@@ -1,11 +1,11 @@
-version: 1.4.3
+version: 1.5.0
 files:
-  - url: RVM-Mac-1.4.3-arm64.zip
-    sha512: QC0e17Vu2KEJFHzYD97OTyn9v45qOrEm8RN0teDwXg9Oq22elAbHgY211CKkMKs3jIMYFG+TyjN/aGcnSwkozQ==
-    size: 112965961
-  - url: RVM-Mac-1.4.3-arm64.dmg
-    sha512: I/YF5gceJcYOrOGs1q3I8IA3BTXcszVpUKef9bANbcsYDpasj8jqlgu7xhoXadBZtx/XH31fSpWL5JMAIo5QmA==
-    size: 117264198
-path: RVM-Mac-1.4.3-arm64.zip
-sha512: QC0e17Vu2KEJFHzYD97OTyn9v45qOrEm8RN0teDwXg9Oq22elAbHgY211CKkMKs3jIMYFG+TyjN/aGcnSwkozQ==
-releaseDate: '2026-12-09T03:04:14.985Z'
+  - url: RVM-Mac-1.5.0-arm64.zip
+    sha512: pnSiPnjholXhIsdT1N4bvHshHJM3zpqG5FFWZky+h/dlYHH6lzgpVejZkmVjABw0lV8f1WnLfYvSddMFImpmRw==
+    size: 135760743
+  - url: RVM-Mac-1.5.0-arm64.dmg
+    sha512: CzKJzmHipjTPAFpNyZAq7+CQ4YpwRO9YsICawo6+Gsm9O9JaHJvmlEdmrMbxIDGkgMmoKZdV0VF/sGljZT3Tug==
+    size: 140239810
+path: RVM-Mac-1.5.0-arm64.zip
+sha512: pnSiPnjholXhIsdT1N4bvHshHJM3zpqG5FFWZky+h/dlYHH6lzgpVejZkmVjABw0lV8f1WnLfYvSddMFImpmRw==
+releaseDate: '2026-12-22T17:33:25.962Z'
